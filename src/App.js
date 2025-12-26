@@ -9,7 +9,7 @@ function App() {
   const [searchTerm, setSearchTerm] = useState('');
   const [emailError, setEmailError] = useState('');
 
-  const courses = [
+  const  courses = [
     'Computer Science',
     'Information Technology',
     'Mechanical Engineering',
